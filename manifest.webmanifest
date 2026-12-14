@@ -1,0 +1,12 @@
+{
+  "name": "moj-projekt",
+  "short_name": "moj-projekt",
+  "id": "com.example.gamename",
+  "description": "Poruszaj się strzałkami i strzelaj spacją. Omijaj pociski lecące w twoją stronę i wachlarze siedmiu kul. Traf przeciwnika 10 razy. Po wyniku naciśnij i puść R, aby zagrać ponownie. Pierwszy strzał włącza muzykę. Po wyniku statek zatrzymuje się, a pociski znikają.",
+  "orientation": "landscape",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "black",
+  "categories": ["games", "entertainment"],
+  "icons": []
+}
